@@ -20,32 +20,36 @@ export default function ContactList({ contacts, onEdit, onDelete }: Props) {
       }
     }
   }
-
+  console.log(contacts)
   return (
-    <ul className="space-y-2">
-      {contacts.map((contact) => (
-        <li key={contact.id} className="flex justify-between items-center p-4 border">
-          <div>
-            <p className="font-bold">{contact.name}</p>
-            <p>{contact.email}</p>
-            {contact.phone && <p>{contact.phone}</p>}
-          </div>
-          <div>
-            <button
-              onClick={() => onEdit(contact)}
-              className="bg-yellow-500 text-white px-2 py-1 mr-2"
-            >
-              Edit
-            </button>
-            <button
-              onClick={() => handleDelete(contact.id)}
-              className="bg-red-500 text-white px-2 py-1"
-            >
-              Delete
-            </button>
-          </div>
-        </li>
-      ))}
-    </ul>
+    <p>om</p>
   )
+
+//   return contacts.length === 0 ? (<div>No products is found</div>): (
+//     <ul className="space-y-2">
+//       {contacts.map((contact) => (
+//         <li key={contact.id} className="flex justify-between items-center p-4 border">
+//           <div>
+//             <p className="font-bold">{contact.name}</p>
+//             <p>{contact.email}</p>
+//             {contact.phone && <p>{contact.phone}</p>}
+//           </div>
+//           <div>
+//             <button
+//               onClick={() => onEdit(contact)}
+//               className="bg-yellow-500 text-white px-2 py-1 mr-2"
+//             >
+//               Edit
+//             </button>
+//             <button
+//               onClick={() => handleDelete(contact.id)}
+//               className="bg-red-500 text-white px-2 py-1"
+//             >
+//               Delete
+//             </button>
+//           </div>
+//         </li>
+//       ))}
+//     </ul>
+//   )
 }

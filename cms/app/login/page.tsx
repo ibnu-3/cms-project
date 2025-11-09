@@ -12,9 +12,11 @@ export default function Login() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     try {
-      await axios.post('/api/auth/login', { email, password })
-      router.push('/')
+      const response= await axios.post('/api/auth/login', { email, password })
+      router.push('/api/contacts')
+      console.log(response.data)
     } catch (error) {
+        console.log(error)
       alert('Login failed')
     }
   }
