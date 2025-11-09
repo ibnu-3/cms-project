@@ -1,0 +1,26 @@
+.container{
+ background-color: rgb(234, 234, 228);
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding:0 20px 0;
+ margin-bottom: 10px;
+ box-shadow: 0 5px 5px 2 rgba(220, 220, 232, 0.867);
+}
+.logo{
+    color:#00cd;
+    font-weight:lighter;
+    font-size: 26px;    
+}
+
+.nav-link{
+    display: flex;
+   align-items: center;
+   gap: 10px; 
+   
+}
+.login-btn{
+    color: rgb(2, 9, 15);
+    text-decoration: none;
+    font-size: 16px; 
+}
